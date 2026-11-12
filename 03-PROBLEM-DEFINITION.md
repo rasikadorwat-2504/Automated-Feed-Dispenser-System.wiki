@@ -20,7 +20,7 @@
 | 10 | How is it controlled? | A push button or toggle switch. | | Yes | |
 | 11 | Does it stop at the end positions? | Yes, cardboard or limit stoppers. | | Yes | |
 | 12 | Does it respond to voice commands? | It doesn't respond to voice commands. | | Yes | |
-| 13 | Does it have any indication unit? | Yes, an LED shows open/closed status. | | Yes | |
+| 13 | Does it have any indication unit? | No indication unit is included. | | Yes | |
 | 14 | Can it detect obstacles? | No, it is controlled manually through the switch. | | Yes | |
 | 15 | What is the maximum size? | Within 40 × 30 × 25 cm. | | | Yes |
 | 16 | What is the maximum weight? | Under 1 kg. | | | Yes |
@@ -46,9 +46,8 @@
 | 03 | Materials to be used | Recyclable and non-toxic |
 | 04 | Reliability | Smooth, jam-free movement |
 | 05 | Interaction | Operated by a single switch |
-| 06 | Indication | LED for open/closed status |
-| 07 | Power supply | Low-voltage battery pack (3 V to 9 V) |
-| 08 | Portability | Lightweight body |
+| 06 | Power supply | Low-voltage battery pack (3 V to 9 V) |
+| 07 | Portability | Lightweight body |
 
 ---
 
@@ -62,11 +61,10 @@
 | 04 | The model should be light and portable. |
 | 05 | The model should be built with low-cost, recyclable materials. |
 | 06 | The movement should be smooth and stop at the end positions. |
-| 07 | The model should have an indication unit. |
-| 08 | The model should be easy to assemble and repair. |
+| 07 | The model should be easy to assemble and repair. |
 
 > ### Problem Definition Version 1.1
-> Design a reliable, low-cost and user-friendly automatic sliding gate model under the theme Automation that opens and closes smoothly and quietly at the press of a single switch. The gate should be safe to use in a home or society environment, light and portable enough to be carried from one place to another, and neat and professional in appearance with a clean painted finish. It should have an indication unit, such as an LED, that clearly shows whether the gate is open or closed, and it should be easy to assemble, maintain and repair using common materials.
+> Design a reliable, low-cost and user-friendly automatic sliding gate model under the theme Automation that opens and closes smoothly and quietly at the press of a single switch. The gate should be safe to use in a home or society environment, light and portable enough to be carried from one place to another, and neat and professional in appearance with a clean painted finish. It should be easy to assemble, maintain and repair using common materials without complex electronics.
 
 ---
 
@@ -96,7 +94,6 @@
 | 03 | The gate can open and close in both directions. |
 | 04 | The gate can start, stop and reverse with a switch. |
 | 05 | The gate stops at the end positions using limit stoppers. |
-| 06 | An LED unit indicates the open or closed status of the gate. |
 
 > ### Problem Definition Version 1.3
 > The gate is driven by a DC gear motor and slides on small wheels along a guided track. It opens and closes in both directions by reversing the motor through a switch, and it stops automatically at both the fully open and fully closed positions and the whole mechanism is supported on a rigid cardboard frame with pillars.
