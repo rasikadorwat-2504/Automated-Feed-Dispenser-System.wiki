@@ -4,77 +4,70 @@
 |---|---|
 | 01 | OPEN GATE |
 | 02 | CLOSE GATE |
-| 03 | SLIDE ON TRACK |
-| 04 | DRIVE USING MOTOR |
+| 03 | SLIDE ON WHEELS |
+| 04 | START AND STOP MOTOR |
 | 05 | REVERSE DIRECTION |
-| 06 | START AND STOP |
-| 07 | STOP AT END POSITIONS |
+| 06 | STOP AT END POSITIONS |
+| 07 | GUIDE THE GATE |
 | 08 | SUPPLY POWER |
-| 09 | SUPPORT STRUCTURE |
+| 09 | SUPPORT THE STRUCTURE |
 
 ## 4.2 FUNCTION TREE
 
 ```mermaid
-graph LR
-A[Open and Close Gate Automatically] --> B[Provide Motion]
-A --> C[Guide Motion]
-A --> D[Control Motion]
-A --> E[Supply Power]
-A --> F[Support Structure]
-B --> B1[Drive using motor]
-B --> B2[Convert rotation to linear motion]
-C --> C1[Slide on track]
-C --> C2[Keep gate aligned]
-D --> D1[Start and stop]
-D --> D2[Reverse direction]
-D --> D3[Stop at end positions]
-E --> E1[Store energy in battery]
-E --> E2[Connect through wires]
-F --> F1[Hold gate on frame]
-F --> F2[Stand on base and pillars]
+flowchart TD
+    A[Open and Close Gate Automatically] --> B[Provide Motion]
+    A --> C[Guide Motion]
+    A --> D[Control Motion]
+    A --> E[Supply Power]
+    A --> F[Support Structure]
+    B --> B1[DC Motor]
+    B --> B2[Pulley and String]
+    C --> C1[Wheels]
+    C --> C2[Cardboard Track]
+    D --> D1[Switch / Push Button]
+    D --> D2[Reverse Wiring]
+    D --> D3[Cardboard End Stoppers]
+    E --> E1[Battery]
+    E --> E2[Connecting Wires]
+    F --> F1[Cardboard Base]
+    F --> F2[Cardboard Pillars]
 ```
 
 ## 4.3 MORPHOLOGICAL CHART
 
-| Function | Option 1 | Option 2 | Option 3 | Option 4 |
-|---|---|---|---|---|
-| Drive using motor | DC gear motor | DC motor with reduction gear | Geared toy motor | Hand crank |
-| Convert rotation to linear motion | Rack and pinion | Belt and pulley | String and spool | Lead screw |
-| Slide on track | Wheels on track | Sliding rail | Hinged swing | Roller bearings |
-| Start and stop | Push button | Toggle switch | Slide switch | Rocker switch |
-| Reverse direction | DPDT switch | Two push buttons | Manual wire swap | Reversing slide switch |
-| Stop at end positions | Cardboard stopper | Rubber stopper | String stopper | Foam stopper |
-| Supply power | AA battery pack | 9 V battery | Rechargeable cell | Power adapter |
-| Support structure | Cardboard frame | Wooden frame | Plastic sheet frame | Foam board frame |
+| Function | Option 1 | Option 2 | Option 3 |
+|---|---|---|---|
+| Provide motion | DC motor with pulley and string | DC motor with wheel friction drive | DC motor with rubber band belt |
+| Guide the gate | Wheels on cardboard track | Wheels on grooved cardboard rail | Cardboard-on-cardboard sliding |
+| Control | Push button | Toggle switch (reverses wires) | Two push buttons (open / close) |
+| Stop at ends | Cardboard stopper | Manual switch off | Stopper plus manual switch off |
+| Power | AA battery holder | 9 V battery | Two battery packs |
+| Structure | Cardboard pillars and base | Folded corrugated box frame | Double-layer cardboard frame |
+| Finish | Paint | Coloured paper | Plain cardboard |
 
 ## 4.4 GENERATED CONCEPTS
 
 ### DESIGN 1
-![Design 1](add-your-image-link-here)
-
-DC gear motor, belt and pulley, wheels on track, push button with DPDT switch, cardboard stopper, AA battery pack, cardboard frame.
+Sliding gate pulled by a DC motor through pulley and string. Wheels run on a cardboard track and a toggle switch reverses the direction. Cardboard stoppers at both ends.
+(Insert sketch here)
 
 ### DESIGN 2
-![Design 2](add-your-image-link-here)
-
-DC gear motor, rack and pinion, sliding rail, toggle switch, rubber stopper, 9 V battery, cardboard frame.
+Sliding gate moved by a wheel on the motor shaft pressed against the gate (friction drive). One push button and cardboard end stoppers.
+(Insert sketch here)
 
 ### DESIGN 3
-![Design 3](add-your-image-link-here)
-
-DC gear motor, string and spool, wheels on track, two push buttons, string stopper, AA battery pack, foam board frame.
+Sliding gate driven by a rubber band belt between two pulleys. Two push buttons, one for open and one for close.
+(Insert sketch here)
 
 ### DESIGN 4
-![Design 4](add-your-image-link-here)
-
-DC gear motor, lead screw, roller bearings, rocker switch, foam stopper, rechargeable cell, cardboard frame.
+Hinged swing gate opened by a string wound on a pulley fixed to the DC motor. A toggle switch gives forward and reverse.
+(Insert sketch here)
 
 ### DESIGN 5
-![Design 5](add-your-image-link-here)
-
-DC motor with reduction gear, hinged swing gate, slide switch, rubber stopper, 9 V battery, plastic sheet frame.
+Two-leaf sliding gate where both leaves open in opposite directions, pulled by one string loop over a motor pulley. One toggle switch.
+(Insert sketch here)
 
 ### DESIGN 6
-![Design 6](add-your-image-link-here)
-
-Geared toy motor, rack and pinion, sliding rail, reversing slide switch, cardboard stopper, AA battery pack, wooden frame.
+Vertical lift gate raised and lowered by string winding on the motor spool. Wheels guide it in cardboard side rails and a push button controls the motor.
+(Insert sketch here)
