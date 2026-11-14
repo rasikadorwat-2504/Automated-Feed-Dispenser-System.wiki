@@ -1,8 +1,3 @@
-## Team Name
-AutoGate Team
-
-## Project Title
-AutoGate: Smart automatic gate system using motor, with secure access control
 
 ## Team Members
 
