@@ -1,1 +1,1 @@
-Welcome to the AutoGate wiki!
+Welcome to the Automated Feed Dispensing System wiki!
